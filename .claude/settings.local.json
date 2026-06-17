@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /Users/martinshaw/.claude/skills -name \"*TEMPLATE*\" 2>/dev/null | sort; find /Users/martinshaw/.claude -maxdepth 2 -name \"*TEMPLATE*\" 2>/dev/null | sort)",
+      "Read(//Users/martinshaw/.claude/skills/**)",
+      "Read(//Users/martinshaw/.claude/**)"
+    ]
+  }
+}

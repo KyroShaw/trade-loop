@@ -1,0 +1,24 @@
+{
+  "name": "@trade-loop/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@trade-loop/db": "workspace:*",
+    "@trade-loop/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@trade-loop/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}
