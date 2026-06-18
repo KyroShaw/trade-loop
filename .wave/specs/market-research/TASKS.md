@@ -5,21 +5,21 @@
 
 ## 任务概览
 
-- [ ] TASK-010：`MemoryCache` 服务端内存缓存类
-- [ ] TASK-011：`marketData.ts` 行情 API 适配器
-- [ ] TASK-012：宏观事件静态 JSON 文件 + `market.*` tRPC 类型定义
-- [ ] TASK-013：`market.getHotSectors` 服务端实现
-- [ ] TASK-014：`market.getMacroEvents` 服务端实现（含 AI 调用）
-- [ ] TASK-015：`market.getOverview` 服务端实现
-- [ ] TASK-016：`<HotSectorsSection>` + `<SectorCard>` + `<TokenRow>` 组件
-- [ ] TASK-017：`<MacroEventsSection>` + `<MacroEventCard>` + `<SentimentLabel>` 组件
-- [ ] TASK-018：行情调研页串联（页面组装 + `<TokenActionSheet>` + `<RefreshHeader>`）
+- [x] TASK-010：`MemoryCache` 服务端内存缓存类
+- [x] TASK-011：`marketData.ts` 行情 API 适配器
+- [x] TASK-012：宏观事件静态 JSON 文件 + `market.*` tRPC 类型定义
+- [x] TASK-013：`market.getHotSectors` 服务端实现
+- [x] TASK-014：`market.getMacroEvents` 服务端实现（含 AI 调用）
+- [x] TASK-015：`market.getOverview` 服务端实现
+- [x] TASK-016：`<HotSectorsSection>` + `<SectorCard>` + `<TokenRow>` 组件
+- [x] TASK-017：`<MacroEventsSection>` + `<MacroEventCard>` + `<SentimentLabel>` 组件
+- [x] TASK-018：行情调研页串联（页面组装 + `<TokenActionSheet>` + `<RefreshHeader>`）
 
 ---
 
 ## TASK-010：`MemoryCache` 服务端内存缓存类
 
-- [ ] TASK-010
+- [x] TASK-010
 预估：15min
 依赖：无（可与 auth-config 并行）
 涉及范围：`apps/server/src/lib/cache.ts`
@@ -76,7 +76,7 @@ Node.js 服务重启时缓存全部失效（冷启动时需回源拉取），属
 
 ## TASK-011：`marketData.ts` 行情 API 适配器
 
-- [ ] TASK-011
+- [x] TASK-011
 预估：1h
 依赖：TASK-010
 涉及范围：`apps/server/src/lib/marketData.ts`
@@ -142,7 +142,7 @@ CoinGecko 免费版有限速（~50 req/min）。确保 15min 缓存 TTL 被正�
 
 ## TASK-012：宏观事件静态 JSON + `market.*` tRPC 类型定义
 
-- [ ] TASK-012
+- [x] TASK-012
 预估：30min
 依赖：无
 涉及范围：`apps/server/src/data/macroEvents.json`，`packages/api/src/` 下 market router 定义
@@ -206,7 +206,7 @@ pnpm check-types
 
 ## TASK-013：`market.getHotSectors` 服务端实现
 
-- [ ] TASK-013
+- [x] TASK-013
 预估：1h
 依赖：TASK-010, TASK-011, TASK-012
 涉及范围：`apps/server/src/` 下 market tRPC router 实现文件
@@ -263,7 +263,7 @@ pnpm check-types
 
 ## TASK-014：`market.getMacroEvents` 服务端实现（含 AI 调用）
 
-- [ ] TASK-014
+- [x] TASK-014
 预估：1h
 依赖：TASK-010, TASK-012
 涉及范围：`apps/server/src/` 下 market tRPC router 实现文件，`apps/server/src/lib/aiClient.ts`（新建）
@@ -325,7 +325,7 @@ AI API Key 环境变量需配置（`packages/env` 中添加 `AI_API_KEY`）。
 
 ## TASK-015：`market.getOverview` 服务端实现
 
-- [ ] TASK-015
+- [x] TASK-015
 预估：30min
 依赖：TASK-013
 涉及范围：`apps/server/src/` 下 market tRPC router 实现文件
@@ -378,7 +378,7 @@ pnpm check-types
 
 ## TASK-016：`<HotSectorsSection>` + `<SectorCard>` + `<TokenRow>` 组件
 
-- [ ] TASK-016
+- [x] TASK-016
 预估：1h
 依赖：TASK-013
 涉及范围：`apps/web/src/features/market/` 下组件文件
@@ -441,7 +441,7 @@ pnpm check-types
 
 ## TASK-017：`<MacroEventsSection>` + `<MacroEventCard>` + `<SentimentLabel>` 组件
 
-- [ ] TASK-017
+- [x] TASK-017
 预估：1h
 依赖：TASK-014
 涉及范围：`apps/web/src/features/market/` 下组件文件
@@ -503,7 +503,7 @@ pnpm check-types
 
 ## TASK-018：行情调研页串联（`<TokenActionSheet>` + `<RefreshHeader>` + 页面组装）
 
-- [ ] TASK-018
+- [x] TASK-018
 预估：30min
 依赖：TASK-016, TASK-017
 涉及范围：`apps/web/src/routes/market.tsx`，`apps/web/src/features/market/TokenActionSheet.tsx`，`apps/web/src/features/market/RefreshHeader.tsx`

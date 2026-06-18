@@ -5,19 +5,19 @@
 
 ## 任务概览
 
-- [ ] TASK-043：`equity.*` tRPC 类型定义
-- [ ] TASK-044：服务端统计计算函数（maxDrawdown / winRate / profitFactor / streaks）
-- [ ] TASK-045：`equity.getCurveData` + `equity.getStats` 完整实现
-- [ ] TASK-046：`equity.generateAiSummary` 实现
-- [ ] TASK-047：`<EquityCurveChart>` Recharts 封装
-- [ ] TASK-048：`<StatGrid>` + `<StatCard>` + `<PeriodSelector>` 组件
-- [ ] TASK-049：`<AiSummaryPanel>` + 资金曲线页组装
+- [x] TASK-043：`equity.*` tRPC 类型定义
+- [x] TASK-044：服务端统计计算函数（maxDrawdown / winRate / profitFactor / streaks）
+- [x] TASK-045：`equity.getCurveData` + `equity.getStats` 完整实现
+- [x] TASK-046：`equity.generateAiSummary` 实现
+- [x] TASK-047：`<EquityCurveChart>` Recharts 封装
+- [x] TASK-048：`<StatGrid>` + `<StatCard>` + `<PeriodSelector>` 组件
+- [x] TASK-049：`<AiSummaryPanel>` + 资金曲线页组装
 
 ---
 
 ## TASK-043：`equity.*` tRPC 类型定义
 
-- [ ] TASK-043
+- [x] TASK-043
 预估：30min
 依赖：TASK-034（`orders` 表已定义，类型可引用）
 涉及范围：`packages/api/src/` 下 equity router 类型文件
@@ -71,7 +71,7 @@ pnpm check-types
 
 ## TASK-044：服务端统计计算函数（maxDrawdown / winRate / profitFactor / streaks）
 
-- [ ] TASK-044
+- [x] TASK-044
 预估：1h
 依赖：TASK-043
 涉及范围：`apps/server/src/features/equity/calculations.ts`
@@ -148,7 +148,7 @@ pnpm check
 
 ## TASK-045：`equity.getCurveData` + `equity.getStats` 完整实现
 
-- [ ] TASK-045
+- [x] TASK-045
 预估：1h
 依赖：TASK-044，TASK-010（`MemoryCache` 已实现）
 涉及范围：`apps/server/src/` 下 equity router 实现文件
@@ -212,7 +212,7 @@ pnpm check-types
 
 ## TASK-046：`equity.generateAiSummary` 实现
 
-- [ ] TASK-046
+- [x] TASK-046
 预估：30min
 依赖：TASK-045（需要 `EquityStats` 数据），TASK-010（`MemoryCache`）
 涉及范围：`apps/server/src/` 下 equity router 实现（扩展）
@@ -266,7 +266,7 @@ pnpm check-types
 
 ## TASK-047：`<EquityCurveChart>` Recharts 封装
 
-- [ ] TASK-047
+- [x] TASK-047
 预估：1h
 依赖：TASK-045
 涉及范围：`apps/web/src/features/equity/EquityCurveChart.tsx`
@@ -352,7 +352,7 @@ Recharts `LineChart` 本身不原生支持分段折线颜色（正值绿、负�
 
 ## TASK-048：`<StatGrid>` + `<StatCard>` + `<PeriodSelector>` 组件
 
-- [ ] TASK-048
+- [x] TASK-048
 预估：30min
 依赖：TASK-043
 涉及范围：`apps/web/src/features/equity/` 下组件文件
@@ -416,7 +416,7 @@ pnpm check
 
 ## TASK-049：`<AiSummaryPanel>` + 资金曲线页组装
 
-- [ ] TASK-049
+- [x] TASK-049
 预估：30min
 依赖：TASK-046, TASK-047, TASK-048
 涉及范围：`apps/web/src/routes/equity.tsx`，`apps/web/src/features/equity/AiSummaryPanel.tsx`

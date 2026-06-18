@@ -5,19 +5,19 @@
 
 ## 任务概览
 
-- [ ] TASK-050：`risk_alerts` Drizzle Schema + 迁移
-- [ ] TASK-051：`riskAlert.*` tRPC 类型定义
-- [ ] TASK-052：`riskCheck.ts` 内部检测函数（连续亏损/盈利/单日超限/高频）
-- [ ] TASK-053：`riskAlert.getActive` + `riskAlert.acknowledge` + `riskAlert.dismissAll` 实现
-- [ ] TASK-054：`<RiskAlertModal>` 全局不可关闭弹窗
-- [ ] TASK-055：`<RiskBanner>` + `<RiskTypeBadge>` 组件
-- [ ] TASK-056：`order.sync` 后置钩子集成（调用 `checkRisksAfterSync`）
+- [x] TASK-050：`risk_alerts` Drizzle Schema + 迁移
+- [x] TASK-051：`riskAlert.*` tRPC 类型定义
+- [x] TASK-052：`riskCheck.ts` 内部检测函数（连续亏损/盈利/单日超限/高频）
+- [x] TASK-053：`riskAlert.getActive` + `riskAlert.acknowledge` + `riskAlert.dismissAll` 实现
+- [x] TASK-054：`<RiskAlertModal>` 全局不可关闭弹窗
+- [x] TASK-055：`<RiskBanner>` + `<RiskTypeBadge>` 组件
+- [x] TASK-056：`order.sync` 后置钩子集成（调用 `checkRisksAfterSync`）
 
 ---
 
 ## TASK-050：`risk_alerts` Drizzle Schema + 迁移
 
-- [ ] TASK-050
+- [x] TASK-050
 预估：15min
 依赖：TASK-002（`user_settings` 已存在，了解 Drizzle schema 模式）
 涉及范围：`packages/db/src/` schema 文件，`pnpm db:generate`
@@ -81,7 +81,7 @@ pnpm check-types
 
 ## TASK-051：`riskAlert.*` tRPC 类型定义
 
-- [ ] TASK-051
+- [x] TASK-051
 预估：15min
 依赖：TASK-050
 涉及范围：`packages/api/src/` 下 risk-alert router 类型文件
@@ -131,7 +131,7 @@ pnpm check-types
 
 ## TASK-052：`riskCheck.ts` 内部检测函数（连续亏损/盈利/单日超限/高频）
 
-- [ ] TASK-052
+- [x] TASK-052
 预估：1h
 依赖：TASK-050（`risk_alerts` 表已存在），TASK-034（`orders` 表已存在）
 涉及范围：`apps/server/src/lib/riskCheck.ts`
@@ -218,7 +218,7 @@ pnpm dev:server
 
 ## TASK-053：`riskAlert.getActive` + `riskAlert.acknowledge` + `riskAlert.dismissAll` 实现
 
-- [ ] TASK-053
+- [x] TASK-053
 预估：30min
 依赖：TASK-051, TASK-052
 涉及范围：`apps/server/src/` 下 risk-alert router 实现文件
@@ -275,7 +275,7 @@ pnpm check-types
 
 ## TASK-054：`<RiskAlertModal>` 全局不可关闭弹窗
 
-- [ ] TASK-054
+- [x] TASK-054
 预估：1h
 依赖：TASK-053
 涉及范围：`apps/web/src/features/risk-alert/RiskAlertModal.tsx`，`apps/web/src/App.tsx`（或根布局）
@@ -355,7 +355,7 @@ focus trap 实现：可使用 `focus-trap-react` 库（如已在依赖中）或�
 
 ## TASK-055：`<RiskBanner>` + `<RiskTypeBadge>` 组件
 
-- [ ] TASK-055
+- [x] TASK-055
 预估：15min
 依赖：TASK-051
 涉及范围：`apps/web/src/features/risk-alert/RiskBanner.tsx`，`apps/web/src/features/risk-alert/RiskTypeBadge.tsx`
@@ -417,7 +417,7 @@ pnpm check
 
 ## TASK-056：`order.sync` 后置钩子集成
 
-- [ ] TASK-056
+- [x] TASK-056
 预估：15min
 依赖：TASK-037（`order.sync` 已实现），TASK-052（`checkRisksAfterSync` 已实现）
 涉及范围：`apps/server/src/` 下 order router 实现（修改 TASK-037 的文件）

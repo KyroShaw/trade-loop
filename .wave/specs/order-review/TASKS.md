@@ -5,21 +5,21 @@
 
 ## 任务概览
 
-- [ ] TASK-034：`orders` + `order_reviews` Drizzle Schema + `user_settings` 扩展字段 + 迁移
-- [ ] TASK-035：`order.*` tRPC 类型定义
-- [ ] TASK-036：Binance API 客户端（HMAC-SHA256 签名 + REST）
-- [ ] TASK-037：`order.sync` 增量同步实现
-- [ ] TASK-038：`order.list` + `order.getById` + `order.saveReviewNotes` 实现
-- [ ] TASK-039：`order.generateReview` 流式 AI 复盘实现
-- [ ] TASK-040：订单列表页（`<OrderCard>` + `<SyncStatusBar>` + Tab）
-- [ ] TASK-041：订单详情页（`<ReviewReasonForm>` + `<AiReviewPanel>` + `<StreamingText>`）
-- [ ] TASK-042：`<ReviewScoreBoard>` + 复盘报告展示
+- [x] TASK-034：`orders` + `order_reviews` Drizzle Schema + `user_settings` 扩展字段 + 迁移
+- [x] TASK-035：`order.*` tRPC 类型定义
+- [x] TASK-036：Binance API 客户端（HMAC-SHA256 签名 + REST）
+- [x] TASK-037：`order.sync` 增量同步实现
+- [x] TASK-038：`order.list` + `order.getById` + `order.saveReviewNotes` 实现
+- [x] TASK-039：`order.generateReview` 流式 AI 复盘实现
+- [x] TASK-040：订单列表页（`<OrderCard>` + `<SyncStatusBar>` + Tab）
+- [x] TASK-041：订单详情页（`<ReviewReasonForm>` + `<AiReviewPanel>` + `<StreamingText>`）
+- [x] TASK-042：`<ReviewScoreBoard>` + 复盘报告展示
 
 ---
 
 ## TASK-034：`orders` + `order_reviews` Drizzle Schema + `user_settings` 扩展字段 + 迁移
 
-- [ ] TASK-034
+- [x] TASK-034
 预估：30min
 依赖：TASK-002（`user_settings` 已存在，此处追加字段）
 涉及范围：`packages/db/src/` schema 文件，`pnpm db:generate`
@@ -80,7 +80,7 @@ pnpm check-types
 
 ## TASK-035：`order.*` tRPC 类型定义
 
-- [ ] TASK-035
+- [x] TASK-035
 预估：30min
 依赖：TASK-034
 涉及范围：`packages/api/src/` 下 order router 类型文件
@@ -133,7 +133,7 @@ tRPC subscription 类型需按项目已有 httpSubscriptionLink 配置方式声�
 
 ## TASK-036：Binance API 客户端（HMAC-SHA256 签名 + REST）
 
-- [ ] TASK-036
+- [x] TASK-036
 预估：1h
 依赖：TASK-003（`crypto.ts` 中已有 AES-256-GCM 工具，这里新增 HMAC）
 涉及范围：`apps/server/src/lib/binanceClient.ts`
@@ -203,7 +203,7 @@ Binance 现货 API 端点（`api.binance.com`）和合约端点（`fapi.binance.
 
 ## TASK-037：`order.sync` 增量同步实现
 
-- [ ] TASK-037
+- [x] TASK-037
 预估：1h
 依赖：TASK-034, TASK-035, TASK-036
 涉及范围：`apps/server/src/` 下 order router 实现文件
@@ -261,7 +261,7 @@ Binance 合约订单的数据结构与现货略有差异，需分别映射到 `o
 
 ## TASK-038：`order.list` + `order.getById` + `order.saveReviewNotes` 实现
 
-- [ ] TASK-038
+- [x] TASK-038
 预估：1h
 依赖：TASK-037
 涉及范围：`apps/server/src/` 下 order router 实现文件
@@ -323,7 +323,7 @@ pnpm check-types
 
 ## TASK-039：`order.generateReview` 流式 AI 复盘实现
 
-- [ ] TASK-039
+- [x] TASK-039
 预估：1h
 依赖：TASK-038（复用 aiClient.ts，参考 TASK-014）
 涉及范围：`apps/server/src/` 下 order router 实现（扩展）
@@ -384,7 +384,7 @@ tRPC subscription 的 SSE 实现方式需与项目已有 httpSubscriptionLink �
 
 ## TASK-040：订单列表页（`<OrderCard>` + `<SyncStatusBar>` + Tab）
 
-- [ ] TASK-040
+- [x] TASK-040
 预估：1h
 依赖：TASK-038
 涉及范围：`apps/web/src/routes/orders/index.tsx`，`apps/web/src/features/order-review/` 下组件
@@ -445,7 +445,7 @@ pnpm dev:server
 
 ## TASK-041：订单详情页（`<ReviewReasonForm>` + `<AiReviewPanel>` + `<StreamingText>`）
 
-- [ ] TASK-041
+- [x] TASK-041
 预估：1h
 依赖：TASK-039, TASK-040
 涉及范围：`apps/web/src/routes/orders/[id].tsx`，`apps/web/src/features/order-review/` 下组件
@@ -513,7 +513,7 @@ tRPC SSE subscription 的前端消费方式需按 ARCH.md 第 3 节的 `httpSubs
 
 ## TASK-042：`<ReviewScoreBoard>` + 复盘报告展示
 
-- [ ] TASK-042
+- [x] TASK-042
 预估：30min
 依赖：TASK-041
 涉及范围：`apps/web/src/features/order-review/ReviewScoreBoard.tsx`

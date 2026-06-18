@@ -3,7 +3,40 @@
     "allow": [
       "Bash(find /Users/martinshaw/.claude/skills -name \"*TEMPLATE*\" 2>/dev/null | sort; find /Users/martinshaw/.claude -maxdepth 2 -name \"*TEMPLATE*\" 2>/dev/null | sort)",
       "Read(//Users/martinshaw/.claude/skills/**)",
-      "Read(//Users/martinshaw/.claude/**)"
+      "Read(//Users/martinshaw/.claude/**)",
+      "Bash(git -C /Users/martinshaw/workspace/trade-loop status)",
+      "Bash(git -C /Users/martinshaw/workspace/trade-loop log --oneline -5)",
+      "Bash(pnpm check-types *)",
+      "Bash(pnpm check *)",
+      "Bash(npx biome *)",
+      "Bash(pnpm db:generate)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); [print\\(k,v\\) for k,v in d.get\\('dependencies',{}\\).items\\(\\) if 'hook' in k.lower\\(\\) or 'form' in k.lower\\(\\) or 'zod' in k.lower\\(\\) or 'react-hook' in k.lower\\(\\)]\")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(json.dumps\\(d.get\\('dependencies',{}\\), indent=2\\)\\)\")",
+      "Bash(mv /Users/martinshaw/workspace/trade-loop/apps/web/src/features/auth/LoginForm.tsx /Users/martinshaw/workspace/trade-loop/apps/web/src/features/auth/login-form.tsx)",
+      "Bash(grep -v \"^$\")",
+      "Bash(pnpm dlx *)",
+      "Bash(pnpm tsc *)",
+      "Bash(echo \"Exit: $?\")",
+      "Bash(grep -v \"^$\\\\|check ━\\\\|Some errors\")",
+      "Bash(pnpm turbo *)",
+      "Bash(sed -i '' 's/^- \\\\[ \\\\] TASK-03[56789]\\\\n/- [x] TASK-03/' /Users/martinshaw/workspace/trade-loop/.wave/specs/order-review/TASKS.md)",
+      "Bash(grep -n \"TASK-03[0-9]\\\\$\" /Users/martinshaw/workspace/trade-loop/.wave/specs/order-review/TASKS.md)",
+      "Bash(sed -i '' 's/^- \\\\[ \\\\] TASK-035$/- [x] TASK-035/; s/^- \\\\[ \\\\] TASK-036$/- [x] TASK-036/; s/^- \\\\[ \\\\] TASK-037$/- [x] TASK-037/; s/^- \\\\[ \\\\] TASK-038$/- [x] TASK-038/; s/^- \\\\[ \\\\] TASK-039$/- [x] TASK-039/' /Users/martinshaw/workspace/trade-loop/.wave/specs/order-review/TASKS.md)",
+      "Bash(grep \"TASK-03[0-9]$\" /Users/martinshaw/workspace/trade-loop/.wave/specs/order-review/TASKS.md)",
+      "Bash(head -5 apps/web/src/routes/_auth/trade-plans.\\\\$id.tsx)",
+      "Read(//Users/martinshaw/workspace/trade-loop/apps/web/src/routes/_auth/**)",
+      "Bash(python3 -c \"import sys,json;d=json.load\\(sys.stdin\\);deps={**d.get\\('dependencies',{}\\),**d.get\\('devDependencies',{}\\)};print\\('\\\\n'.join\\(sorted\\(deps.keys\\(\\)\\)\\)\\)\")",
+      "Bash(pnpm add *)",
+      "Bash(python3 -c \"import sys,json;d=json.load\\(sys.stdin\\);print\\(json.dumps\\(d.get\\('exports',{}\\), indent=2\\)\\)\")",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(pnpm test *)",
+      "Bash(git stash *)",
+      "Bash(bash -x .husky/pre-commit)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(json.dumps\\(d.get\\('scripts',{}\\), indent=2\\)\\)\")"
+    ],
+    "additionalDirectories": [
+      "/Users/martinshaw/workspace/trade-loop/apps/web/src/features/auth"
     ]
   }
 }

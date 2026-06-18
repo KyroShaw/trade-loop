@@ -5,19 +5,19 @@
 
 ## 任务概览
 
-- [ ] TASK-019：`alphaProjects.json` 静态数据文件 + `alpha.*` tRPC 类型定义
-- [ ] TASK-020：ATH 回撤与横盘时间计算逻辑
-- [ ] TASK-021：AI 状态标签批量生成
-- [ ] TASK-022：`alpha.getProjects` 服务端完整实现
-- [ ] TASK-023：`<StatusFilterBar>` + `<AiStatusBadge>` 组件
-- [ ] TASK-024：`<AlphaProjectCard>` + `<DrawdownBadge>` + `<ConsolidationBadge>` 组件
-- [ ] TASK-025：Alpha 项目页串联（URL 筛选 + 前端过滤 + 页面组装）
+- [x] TASK-019：`alphaProjects.json` 静态数据文件 + `alpha.*` tRPC 类型定义
+- [x] TASK-020：ATH 回撤与横盘时间计算逻辑
+- [x] TASK-021：AI 状态标签批量生成
+- [x] TASK-022：`alpha.getProjects` 服务端完整实现
+- [x] TASK-023：`<StatusFilterBar>` + `<AiStatusBadge>` 组件
+- [x] TASK-024：`<AlphaProjectCard>` + `<DrawdownBadge>` + `<ConsolidationBadge>` 组件
+- [x] TASK-025：Alpha 项目页串联（URL 筛选 + 前端过滤 + 页面组装）
 
 ---
 
 ## TASK-019：`alphaProjects.json` 静态数据文件 + `alpha.*` tRPC 类型定义
 
-- [ ] TASK-019
+- [x] TASK-019
 预估：30min
 依赖：无
 涉及范围：`apps/server/src/data/alphaProjects.json`，`packages/api/src/` 下 alpha router 定义
@@ -73,7 +73,7 @@ pnpm check-types
 
 ## TASK-020：ATH 回撤与横盘时间计算逻辑
 
-- [ ] TASK-020
+- [x] TASK-020
 预估：1h
 依赖：TASK-010, TASK-011（复用 `marketData.ts` 和 `MemoryCache`）
 涉及范围：`apps/server/src/features/alpha/calculations.ts`
@@ -148,7 +148,7 @@ K 线历史数据中某些 Token 可能数据不完整，需处理 `null` / 空�
 
 ## TASK-021：AI 状态标签批量生成
 
-- [ ] TASK-021
+- [x] TASK-021
 预估：1h
 依赖：TASK-010, TASK-019（需要 `aiClient.ts`，复用 TASK-014 中创建的）
 涉及范围：`apps/server/src/features/alpha/aiStatus.ts`
@@ -209,7 +209,7 @@ AI 输出可能不是有效 JSON，需 `try-catch` 包裹 `JSON.parse`，解析�
 
 ## TASK-022：`alpha.getProjects` 服务端完整实现
 
-- [ ] TASK-022
+- [x] TASK-022
 预估：1h
 依赖：TASK-019, TASK-020, TASK-021
 涉及范围：`apps/server/src/` 下 alpha tRPC router 实现文件
@@ -269,7 +269,7 @@ pnpm check-types
 
 ## TASK-023：`<StatusFilterBar>` + `<AiStatusBadge>` 组件
 
-- [ ] TASK-023
+- [x] TASK-023
 预估：30min
 依赖：TASK-022
 涉及范围：`apps/web/src/features/alpha/StatusFilterBar.tsx`，`apps/web/src/features/alpha/AiStatusBadge.tsx`
@@ -325,7 +325,7 @@ pnpm check
 
 ## TASK-024：`<AlphaProjectCard>` + `<DrawdownBadge>` + `<ConsolidationBadge>` 组件
 
-- [ ] TASK-024
+- [x] TASK-024
 预估：1h
 依赖：TASK-023
 涉及范围：`apps/web/src/features/alpha/AlphaProjectCard.tsx`，`apps/web/src/features/alpha/` 下 badge 文件
@@ -387,7 +387,7 @@ pnpm dev:server
 
 ## TASK-025：Alpha 项目页串联（URL 筛选 + 前端过滤 + 页面组装）
 
-- [ ] TASK-025
+- [x] TASK-025
 预估：30min
 依赖：TASK-023, TASK-024
 涉及范围：`apps/web/src/routes/alpha.tsx`，TanStack Router 路由注册

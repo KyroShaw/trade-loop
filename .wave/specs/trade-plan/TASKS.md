@@ -5,20 +5,20 @@
 
 ## 任务概览
 
-- [ ] TASK-026：`trade_plans` + `trade_plan_orders` Drizzle Schema + 迁移
-- [ ] TASK-027：`tradePlan.*` tRPC 类型定义
-- [ ] TASK-028：`tradePlan.create` + `tradePlan.list` 服务端实现
-- [ ] TASK-029：`tradePlan.getById` + `tradePlan.updateStatus` + `tradePlan.linkOrder` 实现
-- [ ] TASK-030：`calculateRisk` 前端纯函数
-- [ ] TASK-031：`<TradePlanCard>` + 计划列表页
-- [ ] TASK-032：创建计划页（`<DirectionSelector>` + `<StopLossWarning>` + `<RiskCalculator>`）
-- [ ] TASK-033：计划详情页 + `<LinkOrderModal>`
+- [x] TASK-026：`trade_plans` + `trade_plan_orders` Drizzle Schema + 迁移
+- [x] TASK-027：`tradePlan.*` tRPC 类型定义
+- [x] TASK-028：`tradePlan.create` + `tradePlan.list` 服务端实现
+- [x] TASK-029：`tradePlan.getById` + `tradePlan.updateStatus` + `tradePlan.linkOrder` 实现
+- [x] TASK-030：`calculateRisk` 前端纯函数
+- [x] TASK-031：`<TradePlanCard>` + 计划列表页
+- [x] TASK-032：创建计划页（`<DirectionSelector>` + `<StopLossWarning>` + `<RiskCalculator>`）
+- [x] TASK-033：计划详情页 + `<LinkOrderModal>`
 
 ---
 
 ## TASK-026：`trade_plans` + `trade_plan_orders` Drizzle Schema + 迁移
 
-- [ ] TASK-026
+- [x] TASK-026
 预估：30min
 依赖：TASK-002（`user_settings` 已建立，了解 Drizzle schema 模式）
 涉及范围：`packages/db/src/` schema 文件，`pnpm db:generate`
@@ -70,7 +70,7 @@ pnpm check-types
 
 ## TASK-027：`tradePlan.*` tRPC 类型定义
 
-- [ ] TASK-027
+- [x] TASK-027
 预估：30min
 依赖：TASK-026
 涉及范围：`packages/api/src/` 下 trade-plan router 类型文件
@@ -123,7 +123,7 @@ pnpm check-types
 
 ## TASK-028：`tradePlan.create` + `tradePlan.list` 服务端实现
 
-- [ ] TASK-028
+- [x] TASK-028
 预估：1h
 依赖：TASK-027
 涉及范围：`apps/server/src/` 下 trade-plan router 实现文件
@@ -180,7 +180,7 @@ pnpm check-types
 
 ## TASK-029：`tradePlan.getById` + `tradePlan.updateStatus` + `tradePlan.linkOrder` 实现
 
-- [ ] TASK-029
+- [x] TASK-029
 预估：1h
 依赖：TASK-028
 涉及范围：`apps/server/src/` 下 trade-plan router 实现文件（继续补充）
@@ -243,7 +243,7 @@ pnpm check-types
 
 ## TASK-030：`calculateRisk` 前端纯函数
 
-- [ ] TASK-030
+- [x] TASK-030
 预估：15min
 依赖：无
 涉及范围：`apps/web/src/features/trade-plan/riskCalculator.ts`
@@ -304,7 +304,7 @@ pnpm check
 
 ## TASK-031：`<TradePlanCard>` + 计划列表页
 
-- [ ] TASK-031
+- [x] TASK-031
 预估：1h
 依赖：TASK-028
 涉及范围：`apps/web/src/features/trade-plan/TradePlanCard.tsx`，`apps/web/src/routes/trade-plans.tsx`
@@ -362,7 +362,7 @@ pnpm dev:server
 
 ## TASK-032：创建计划页（`<DirectionSelector>` + `<StopLossWarning>` + `<RiskCalculator>`）
 
-- [ ] TASK-032
+- [x] TASK-032
 预估：1h
 依赖：TASK-028, TASK-030
 涉及范围：`apps/web/src/routes/trade-plans/new.tsx`，`apps/web/src/features/trade-plan/` 下组件文件
@@ -422,7 +422,7 @@ React Hook Form `watch` 联动 `useMemo` 会产生每次渲染重算，需确保
 
 ## TASK-033：计划详情页 + `<LinkOrderModal>`
 
-- [ ] TASK-033
+- [x] TASK-033
 预估：1h
 依赖：TASK-029, TASK-031
 涉及范围：`apps/web/src/routes/trade-plans/[id].tsx`，`apps/web/src/features/trade-plan/LinkOrderModal.tsx`

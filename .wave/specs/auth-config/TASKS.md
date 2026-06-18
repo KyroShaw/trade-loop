@@ -5,21 +5,21 @@
 
 ## 任务概览
 
-- [ ] TASK-001：环境变量配置与 `@trade-loop/env` 扩展
-- [ ] TASK-002：`user_settings` Drizzle Schema 定义
-- [ ] TASK-003：AES-256-GCM 加解密工具函数
-- [ ] TASK-004：`settings.*` tRPC Procedures 类型定义
-- [ ] TASK-005：`settings.*` tRPC Procedures 服务端实现
-- [ ] TASK-006：Better-auth 实例配置与 Hono 挂载
-- [ ] TASK-007：TanStack Router 路由守卫
-- [ ] TASK-008：登录页 `<LoginPage>` + `<LoginForm>`
-- [ ] TASK-009：设置页 `<ApiKeySection>` + `<RiskThresholdsSection>`
+- [x] TASK-001：环境变量配置与 `@trade-loop/env` 扩展
+- [x] TASK-002：`user_settings` Drizzle Schema 定义
+- [x] TASK-003：AES-256-GCM 加解密工具函数
+- [x] TASK-004：`settings.*` tRPC Procedures 类型定义
+- [x] TASK-005：`settings.*` tRPC Procedures 服务端实现
+- [x] TASK-006：Better-auth 实例配置与 Hono 挂载
+- [x] TASK-007：TanStack Router 路由守卫
+- [x] TASK-008：登录页 `<LoginPage>` + `<LoginForm>`
+- [x] TASK-009：设置页 `<ApiKeySection>` + `<RiskThresholdsSection>`
 
 ---
 
 ## TASK-001：环境变量配置与 `@trade-loop/env` 扩展
 
-- [ ] TASK-001
+- [x] TASK-001
 预估：15min
 依赖：无
 涉及范围：`packages/env/src/index.ts`，`.env.example`
@@ -67,7 +67,7 @@ pnpm check
 
 ## TASK-002：`user_settings` Drizzle Schema 定义
 
-- [ ] TASK-002
+- [x] TASK-002
 预估：30min
 依赖：TASK-001
 涉及范围：`packages/db/src/schema.ts`（或对应 schema 文件），`pnpm db:generate`
@@ -128,7 +128,7 @@ pnpm check-types
 
 ## TASK-003：AES-256-GCM 加解密工具函数
 
-- [ ] TASK-003
+- [x] TASK-003
 预估：30min
 依赖：TASK-001
 涉及范围：`apps/server/src/lib/crypto.ts`
@@ -187,7 +187,7 @@ pnpm check
 
 ## TASK-004：`settings.*` tRPC Procedures 类型定义
 
-- [ ] TASK-004
+- [x] TASK-004
 预估：30min
 依赖：TASK-002
 涉及范围：`packages/api/src/` 下相关 router 文件
@@ -241,7 +241,7 @@ pnpm check-types
 
 ## TASK-005：`settings.*` tRPC Procedures 服务端实现
 
-- [ ] TASK-005
+- [x] TASK-005
 预估：1h
 依赖：TASK-002, TASK-003, TASK-004
 涉及范围：`apps/server/src/` 下 settings router 实现文件
@@ -295,7 +295,7 @@ pnpm dev:server  # 启动后手动验证接口
 
 ## TASK-006：Better-auth 实例配置与 Hono 挂载
 
-- [ ] TASK-006
+- [x] TASK-006
 预估：30min
 依赖：TASK-002
 涉及范围：`packages/auth/src/index.ts`，`apps/server/src/index.ts`（或 app entry）
@@ -348,7 +348,7 @@ curl -X POST http://localhost:3000/api/auth/sign-in/email \
 
 ## TASK-007：TanStack Router 路由守卫
 
-- [ ] TASK-007
+- [x] TASK-007
 预估：30min
 依赖：TASK-006
 涉及范围：`apps/web/src/routes/` 路由文件，`apps/web/src/main.tsx`（或 router 入口）
@@ -399,7 +399,7 @@ TanStack Router 与 better-auth Client 的 session 读取可能有异步时序�
 
 ## TASK-008：登录页 `<LoginPage>` + `<LoginForm>`
 
-- [ ] TASK-008
+- [x] TASK-008
 预估：30min
 依赖：TASK-006, TASK-007
 涉及范围：`apps/web/src/routes/login.tsx`，`apps/web/src/features/auth/LoginForm.tsx`
@@ -455,7 +455,7 @@ pnpm check-types
 
 ## TASK-009：设置页 `<ApiKeySection>` + `<RiskThresholdsSection>`
 
-- [ ] TASK-009
+- [x] TASK-009
 预估：1h
 依赖：TASK-005, TASK-007
 涉及范围：`apps/web/src/routes/settings.tsx`，`apps/web/src/features/settings/` 下组件文件

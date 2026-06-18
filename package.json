@@ -18,6 +18,7 @@
     "db:migrate": "turbo -F @trade-loop/db db:migrate",
     "check": "ultracite check",
     "fix": "ultracite fix",
+    "test": "echo 'No tests configured yet'",
     "prepare": "husky"
   },
   "dependencies": {
